@@ -1,63 +1,48 @@
 {
   "name": "rectangle",
   "displayName": "Rectangle",
+  "description": "A filled rectangular shape with a fully configurable border. Use it as a background panel, a colored accent block, or a framing element for other widgets.",
   "filename": "Rectangle.tsx",
   "config": [
     {
       "name": "background_color",
       "label": "Color",
+      "description": "The fill color of the rectangle's interior.",
       "type": "color"
     },
     {
       "name": "border_color",
       "label": "Color",
+      "description": "The color of the rectangle's border.",
       "type": "color"
     },
     {
       "name": "border_thickness",
       "label": "Thickness (px)",
+      "description": "The thickness of the border in pixels. Set to 0 to hide the border entirely.",
       "type": "number",
       "min": 0
     },
     {
       "name": "border_radius",
       "label": "Radius (px)",
+      "description": "The corner radius of the rectangle in pixels. Increase to create rounded corners.",
       "type": "number",
       "min": 0
     },
     {
       "name": "border_style",
       "label": "Style",
+      "description": "The style of the border line. Choose between a continuous solid line or a dashed pattern.",
       "type": "select",
       "options": [
-        {
-          "label": "Solid",
-          "value": "solid"
-        },
-        {
-          "label": "Dashed",
-          "value": "dashed"
-        }
+        { "label": "Solid",  "value": "solid"  },
+        { "label": "Dashed", "value": "dashed" }
       ]
     }
   ],
   "layout": [
-    {
-      "type": "fieldset",
-      "label": "Fill",
-      "children": [
-        "background_color"
-      ]
-    },
-    {
-      "type": "fieldset",
-      "label": "Border",
-      "children": [
-        "border_color",
-        "border_thickness",
-        "border_radius",
-        "border_style"
-      ]
-    }
+    { "type": "fieldset", "label": "Fill",   "children": ["background_color"] },
+    { "type": "fieldset", "label": "Border", "children": ["border_color", "border_thickness", "border_radius", "border_style"] }
   ]
 }

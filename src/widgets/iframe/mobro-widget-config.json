@@ -1,11 +1,13 @@
 {
   "name": "iframe",
   "displayName": "Iframe",
+  "description": "Embed any website or web-based application directly into your dashboard. Useful for integrating external dashboards, live web feeds, or custom HTML pages.",
   "filename": "Iframe.tsx",
   "config": [
     {
       "name": "external_url",
       "label": "External Url",
+      "description": "The URL of the website or web application to embed inside the widget.",
       "type": "string"
     }
   ]

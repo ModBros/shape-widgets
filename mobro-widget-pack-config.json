@@ -1,6 +1,6 @@
 {
   "name": "modbros_shapes",
   "displayName": "Shapes",
-  "description": "Includes customizable widgets to draw basic shapes such as lines or rectangles as well as a widget to include images.",
+  "description": "Provides a set of shapes to customize your dashboard. Can be used to provide backgrounds, lines, animated elements using GIFs or videos and even embed whole websites.",
   "author": "ModBros"
 }

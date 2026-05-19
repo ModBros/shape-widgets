@@ -1,90 +1,57 @@
 {
   "name": "image",
   "displayName": "Image",
+  "description": "Display any image on your dashboard, either from a local file or an external URL.",
   "filename": "Image.tsx",
   "config": [
     {
       "name": "image",
       "label": "Image",
+      "description": "A local image file to display. Supports common formats including PNG, JPG, SVG, and GIF.",
       "type": "file",
       "accept": "image/*"
     },
     {
       "name": "external_url",
       "label": "External Url",
+      "description": "A URL pointing to an external image to display. Takes precedence over a locally uploaded file if both are set.",
       "type": "string"
     },
     {
       "name": "size",
       "label": "Size",
+      "description": "How the image is scaled to fit the widget area. Cover fills the entire area and may crop the image; Contain fits the whole image inside the area and may leave empty space.",
       "type": "select",
       "options": [
-        {
-          "label": "Cover",
-          "value": "cover"
-        },
-        {
-          "label": "Contain",
-          "value": "contain"
-        }
+        { "label": "Cover",   "value": "cover"   },
+        { "label": "Contain", "value": "contain" }
       ]
     },
     {
       "name": "position_x",
       "label": "Horizontal Align",
+      "description": "The horizontal anchor point of the image within the widget area. Relevant when the image is cropped by the Cover sizing mode.",
       "type": "select",
       "options": [
-        {
-          "label": "Left",
-          "value": "left"
-        },
-        {
-          "label": "Center",
-          "value": "center"
-        },
-        {
-          "label": "Right",
-          "value": "right"
-        }
+        { "label": "Left",   "value": "left"   },
+        { "label": "Center", "value": "center" },
+        { "label": "Right",  "value": "right"  }
       ]
     },
     {
       "name": "position_y",
       "label": "Vertical Align",
+      "description": "The vertical anchor point of the image within the widget area. Relevant when the image is cropped by the Cover sizing mode.",
       "type": "select",
       "options": [
-        {
-          "label": "Top",
-          "value": "top"
-        },
-        {
-          "label": "Center",
-          "value": "center"
-        },
-        {
-          "label": "Bottom",
-          "value": "bottom"
-        }
+        { "label": "Top",    "value": "top"    },
+        { "label": "Center", "value": "center" },
+        { "label": "Bottom", "value": "bottom" }
       ]
     }
   ],
   "layout": [
-    {
-      "type": "fieldset",
-      "label": "Source",
-      "children": [
-        "image",
-        "external_url"
-      ]
-    },
-    {
-      "type": "fieldset",
-      "label": "Options",
-      "children": [
-        "size",
-        "position_x",
-        "position_y"
-      ]
-    }
+    { "type": "fieldset", "label": "Source",  "children": ["image", "external_url"] },
+    { "type": "fieldset", "label": "Options", "children": ["size", "position_x", "position_y"] }
   ]
 }

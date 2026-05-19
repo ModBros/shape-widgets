@@ -1,57 +1,48 @@
 {
   "name": "video",
   "displayName": "Video",
+  "description": "Embed and play a video directly on your dashboard from a local file or an external URL.",
   "filename": "Video.tsx",
   "config": [
     {
       "name": "video",
       "label": "Video",
+      "description": "A local video file to play.",
       "type": "file"
     },
     {
       "name": "external_url",
       "label": "External Url",
+      "description": "A URL pointing to an external video source to play. Takes precedence over a locally uploaded file if both are set.",
       "type": "string"
     },
     {
       "name": "autoplay",
       "label": "Autoplay",
+      "description": "When enabled, the video starts playing automatically as soon as it is loaded.",
       "type": "checkbox"
     },
     {
       "name": "loop",
       "label": "Loop",
+      "description": "When enabled, the video restarts from the beginning each time it reaches the end.",
       "type": "checkbox"
     },
     {
       "name": "controls",
       "label": "Controls",
+      "description": "When enabled, playback controls such as play, pause, and a seek bar are shown on the video.",
       "type": "checkbox"
     },
     {
       "name": "mute",
       "label": "Mute",
+      "description": "When enabled, the video plays without audio.",
       "type": "checkbox"
     }
   ],
   "layout": [
-    {
-      "type": "fieldset",
-      "label": "Source",
-      "children": [
-        "video",
-        "external_url"
-      ]
-    },
-    {
-      "type": "fieldset",
-      "label": "Options",
-      "children": [
-        "autoplay",
-        "loop",
-        "controls",
-        "mute"
-      ]
-    }
+    { "type": "fieldset", "label": "Source",  "children": ["video", "external_url"] },
+    { "type": "fieldset", "label": "Options", "children": ["autoplay", "loop", "controls", "mute"] }
   ]
 }

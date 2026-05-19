@@ -1,86 +1,60 @@
 {
   "name": "text",
   "displayName": "Text",
+  "description": "A free-form text widget that lets you place any static label, heading, or description anywhere on your dashboard.",
   "filename": "Text.tsx",
   "config": [
     {
       "name": "text",
       "type": "string",
-      "label": "Text"
+      "label": "Text",
+      "description": "The static text content to display in this widget."
     },
     {
       "name": "align_horizontal",
       "type": "select",
       "label": "Align Horizontal",
+      "description": "The horizontal alignment of the text within the widget area.",
       "options": [
-        {
-          "label": "Left",
-          "value": "flex-start"
-        },
-        {
-          "label": "Center",
-          "value": "center"
-        },
-        {
-          "label": "Right",
-          "value": "flex-end"
-        }
+        { "label": "Left",   "value": "flex-start" },
+        { "label": "Center", "value": "center"     },
+        { "label": "Right",  "value": "flex-end"   }
       ]
     },
     {
       "name": "align_vertical",
       "type": "select",
       "label": "Align Vertical",
+      "description": "The vertical alignment of the text within the widget area.",
       "options": [
-        {
-          "label": "Top",
-          "value": "flex-start"
-        },
-        {
-          "label": "Center",
-          "value": "center"
-        },
-        {
-          "label": "Bottom",
-          "value": "flex-end"
-        }
+        { "label": "Top",    "value": "flex-start" },
+        { "label": "Center", "value": "center"     },
+        { "label": "Bottom", "value": "flex-end"   }
       ]
     },
     {
       "name": "text_color",
       "type": "color",
-      "label": "Text Color"
+      "label": "Text Color",
+      "description": "The color of the displayed text."
     },
     {
       "name": "font_size",
       "type": "number",
       "label": "Font Size",
+      "description": "The font size of the text in pixels.",
       "min": 0
     },
     {
       "name": "font",
+      "type": "font",
       "label": "Font",
-      "type": "font"
+      "description": "The font family used to render the text."
     }
   ],
   "layout": [
     "text",
-    {
-      "type": "fieldset",
-      "label": "Alignment",
-      "children": [
-        "align_horizontal",
-        "align_vertical"
-      ]
-    },
-    {
-      "type": "fieldset",
-      "label": "Style",
-      "children": [
-        "text_color",
-        "font_size",
-        "font"
-      ]
-    }
+    { "type": "fieldset", "label": "Alignment", "children": ["align_horizontal", "align_vertical"] },
+    { "type": "fieldset", "label": "Style",     "children": ["text_color", "font_size", "font"]    }
   ]
 }

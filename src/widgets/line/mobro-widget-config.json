@@ -1,65 +1,44 @@
 {
   "name": "line",
   "displayName": "Line",
+  "description": "A straight line that can be oriented horizontally, vertically, or diagonally across your dashboard.",
   "filename": "Line.tsx",
   "config": [
     {
       "name": "line_color",
       "label": "Color",
+      "description": "The color of the line.",
       "type": "color"
     },
     {
       "name": "line_thickness",
       "label": "Thickness (px)",
+      "description": "The thickness of the line in pixels.",
       "type": "number"
     },
     {
       "name": "corner_start",
       "label": "Start",
+      "description": "The style of the line's start endpoint. Choose between a flat normal end or a rounded cap.",
       "type": "select",
       "options": [
-        {
-          "label": "Normal",
-          "value": "normal"
-        },
-        {
-          "label": "Rounded",
-          "value": "rounded"
-        }
+        { "label": "Normal",  "value": "normal"  },
+        { "label": "Rounded", "value": "rounded" }
       ]
     },
     {
       "name": "corner_end",
       "label": "End",
+      "description": "The style of the line's end endpoint. Choose between a flat normal end or a rounded cap.",
       "type": "select",
       "options": [
-        {
-          "label": "Normal",
-          "value": "normal"
-        },
-        {
-          "label": "Rounded",
-          "value": "rounded"
-        }
+        { "label": "Normal",  "value": "normal"  },
+        { "label": "Rounded", "value": "rounded" }
       ]
     }
   ],
   "layout": [
-    {
-      "type": "fieldset",
-      "label": "Line",
-      "children": [
-        "line_color",
-        "line_thickness"
-      ]
-    },
-    {
-      "type": "fieldset",
-      "label": "Corner",
-      "children": [
-        "corner_start",
-        "corner_end"
-      ]
-    }
+    { "type": "fieldset", "label": "Line",   "children": ["line_color", "line_thickness"] },
+    { "type": "fieldset", "label": "Corner", "children": ["corner_start", "corner_end"]  }
   ]
 }
