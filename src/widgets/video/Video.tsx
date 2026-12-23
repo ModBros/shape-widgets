@@ -26,7 +26,7 @@ const Video: FunctionComponent = () => {
 
   return (
     <StyledVideo autoPlay={autoplay} controls={controls} muted={mute} loop={loop}>
-      <source src={externalUrl ? externalUrl : video.src} type={'video/mp4'} />
+      <source src={externalUrl ? externalUrl : video?.src} type={'video/mp4'} />
     </StyledVideo>
   )
 }

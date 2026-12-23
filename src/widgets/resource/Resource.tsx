@@ -14,8 +14,10 @@ const Resource: FunctionComponent = () => {
   const posX = useSelectField({field: 'position_x', defaultValue: 'center'})
   const posY = useSelectField({field: 'position_y', defaultValue: 'center'})
 
-  const memo = useCallback((channelValue: ChannelValue) => {
-    return createMetricResourcePath(channelValue?.value?.value?.toString());
+  const memo = useCallback((channelValue: ChannelValue | null) => {
+    const resourceId = channelValue?.value?.value?.toString();
+
+    return resourceId ? createMetricResourcePath(resourceId) : null;
   }, [])
   const {value, channelValue} = useMemoizedMetricField({field: 'metric', memo})
 
@@ -28,7 +30,7 @@ const Resource: FunctionComponent = () => {
   }
 
   return <StyledImage size={size} posX={posX} posY={posY} style={{
-    backgroundImage: `url('${value}')`
+    backgroundImage: value ? `url('${value}')` : undefined
   }}/>
 }
 

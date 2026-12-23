@@ -8,7 +8,8 @@
       "name": "background_color",
       "label": "Color",
       "description": "The fill color of the rectangle's interior.",
-      "type": "color"
+      "type": "color",
+      "defaultValue": { "hex": "#000000", "alpha": 1 }
     },
     {
       "name": "border_color",
@@ -21,6 +22,7 @@
       "label": "Thickness (px)",
       "description": "The thickness of the border in pixels. Set to 0 to hide the border entirely.",
       "type": "number",
+      "defaultValue": 0,
       "min": 0
     },
     {
@@ -28,13 +30,15 @@
       "label": "Radius (px)",
       "description": "The corner radius of the rectangle in pixels. Increase to create rounded corners.",
       "type": "number",
+      "defaultValue": 0,
       "min": 0
     },
     {
       "name": "border_style",
       "label": "Style",
       "description": "The style of the border line. Choose between a continuous solid line or a dashed pattern.",
-      "type": "select",
+      "type": "button-group",
+      "defaultValue": "solid",
       "options": [
         { "label": "Solid",  "value": "solid"  },
         { "label": "Dashed", "value": "dashed" }

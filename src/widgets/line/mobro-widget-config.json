@@ -8,19 +8,22 @@
       "name": "line_color",
       "label": "Color",
       "description": "The color of the line.",
-      "type": "color"
+      "type": "color",
+      "defaultValue": { "hex": "#000000", "alpha": 1 }
     },
     {
       "name": "line_thickness",
       "label": "Thickness (px)",
       "description": "The thickness of the line in pixels.",
-      "type": "number"
+      "type": "number",
+      "defaultValue": 3
     },
     {
       "name": "corner_start",
       "label": "Start",
       "description": "The style of the line's start endpoint. Choose between a flat normal end or a rounded cap.",
-      "type": "select",
+      "type": "button-group",
+      "defaultValue": "normal",
       "options": [
         { "label": "Normal",  "value": "normal"  },
         { "label": "Rounded", "value": "rounded" }
@@ -30,7 +33,8 @@
       "name": "corner_end",
       "label": "End",
       "description": "The style of the line's end endpoint. Choose between a flat normal end or a rounded cap.",
-      "type": "select",
+      "type": "button-group",
+      "defaultValue": "normal",
       "options": [
         { "label": "Normal",  "value": "normal"  },
         { "label": "Rounded", "value": "rounded" }

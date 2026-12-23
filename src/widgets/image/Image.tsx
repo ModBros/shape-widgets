@@ -51,7 +51,7 @@ const Image: FunctionComponent = () => {
       posX={posX}
       posY={posY}
       style={{
-        backgroundImage: `url('${externalUrl ? externalUrl : image.src}')`
+        backgroundImage: `url('${externalUrl ? externalUrl : image?.src}')`
       }}
     />
   )

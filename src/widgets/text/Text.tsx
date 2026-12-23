@@ -6,7 +6,7 @@ const Text: FunctionComponent = () => {
   const alignHorizontal = useSelectField({field: 'align_horizontal', defaultValue: 'flex-start'});
   const alignVertical = useSelectField({field: 'align_vertical', defaultValue: 'flex-start'});
   const textColor = useColorField({field: 'text_color', defaultColor: '#000000'});
-  const font = useFontField({field: 'font'});
+  const font = useFontField({field: 'font'}) ?? undefined;
   const fontSize = useNumberField({field: 'font_size'});
 
   return (

@@ -6,19 +6,17 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@types/react": "19.3.0",
-    "prettier": "2.6.2",
-    "@modbros/dashboard-cli": "^2.0.0",
-    "react-native": "0.75.5",
-    "@modbros/widget-pack-tooling": "^1.1.0",
+    "@types/react": "19.3.4",
+    "@modbros/dashboard-cli": "^2.1.0",
+    "@modbros/widget-pack-tooling": "^2.0.0",
     "@types/lodash-es": "4.17.12",
-    "typescript": "6.0.3",
-    "oxlint": "1.92.0",
-    "oxfmt": "0.75.0"
+    "typescript": "7.0.2",
+    "oxlint": "1.98.0",
+    "oxfmt": "0.83.0"
   },
   "dependencies": {
     "react": "19.3.1",
-    "styled-components": "6.6.0",
+    "styled-components": "6.7.0",
     "@visx/visx": "4.0.0",
     "@visx/annotation": "4.0.0",
     "@visx/axis": "4.0.0",
@@ -87,7 +85,6 @@
     "react-spring": "10.0.4",
     "lodash-es": "4.18.1",
     "@tanstack/react-query": "4.44.0",
-    "recoil": "0.7.7",
     "@modbros/dashboard-sdk": "^2.0.0",
     "@modbros/dashboard-core": "^2.0.0"
   },

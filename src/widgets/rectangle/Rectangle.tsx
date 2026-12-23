@@ -1,4 +1,4 @@
-import React, {FunctionComponent} from 'react'
+import React, {CSSProperties, FunctionComponent} from 'react'
 import {useColorField, useNumberField, useSelectField} from "@modbros/dashboard-sdk";
 
 const Rectangle: FunctionComponent = () => {
@@ -14,7 +14,7 @@ const Rectangle: FunctionComponent = () => {
       borderColor: borderColor.toRgbaCss(),
       borderWidth: `${borderThickness}px`,
       borderRadius: `${borderRadius}px`,
-      borderStyle
+      borderStyle: borderStyle as CSSProperties['borderStyle']
     }}/>
   )
 }
